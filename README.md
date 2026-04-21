@@ -1,1 +1,3 @@
-THIS IS TEST BRANCH 
+## How to run
+Run the program with:
+python hello.py
